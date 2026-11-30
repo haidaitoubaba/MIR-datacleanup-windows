@@ -1,3 +1,5 @@
+> **This repository is archived.** MIR Cleanup for Mac, Windows and web is now developed in [haidaitoubaba/MIR-datacleanup](https://github.com/haidaitoubaba/MIR-datacleanup), where new releases are published. Downloads already published on this page keep working.
+
 # MIR Cleanup 1.4.0 for Windows 11 x64
 
 MIR Cleanup supports review and cleanup of mid-infrared spectra and reference data before modelling. The Windows port uses the [Mac v1.4.0 source](https://github.com/haidaitoubaba/MIR-datacleanup-mac/tree/v1.4.0). This version adds the redesigned review workbench, Light, Night and System appearance modes, and automatic candidate cleanup in a separate session copy.
